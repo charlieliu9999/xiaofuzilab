@@ -49,6 +49,11 @@ const known = {
     description: '野心分提速、高度、深度、广度四型：高度问目标之后的目标，深度用顶尖从业者的工具与外部裁判，广度把别的领域搬进来。',
     category: '学习笔记', date: '2026-10-27', order: 6,
   },
+  '/ai-notes/ai-ghostwriting/': {
+    title: '卖系统，不卖活儿——Dan Koe 谈 AI 代笔精读',
+    description: '注意力决定生意上限，代笔要卖系统不卖单篇：提取声音、给内容派任务、为具体的人写、重质量、做分发；附 Eden 招生层与收入口径核查。',
+    category: '学习笔记', date: '2026-11-08', order: 8,
+  },
 };
 
 function htmlFiles(dir) {
