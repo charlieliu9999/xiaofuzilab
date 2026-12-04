@@ -54,6 +54,11 @@ const known = {
     description: '注意力决定生意上限，代笔要卖系统不卖单篇：提取声音、给内容派任务、为具体的人写、重质量、做分发；附 Eden 招生层与收入口径核查。',
     category: '学习笔记', date: '2026-11-08', order: 8,
   },
+  '/ai-notes/build-skills-not-agents/': {
+    title: '别建 agent，建 skill——Anthropic 演讲精读',
+    description: '通用 agent 已经够用，缺的是领域专业知识：Skill 是装手艺的文件夹，渐进披露、与 MCP 互补；落到 PACS，是把影像科流程 know-how 沉淀成 Skill，而不是再造 agent。',
+    category: '学习笔记', date: '2026-12-05', order: 9,
+  },
 };
 
 function htmlFiles(dir) {
