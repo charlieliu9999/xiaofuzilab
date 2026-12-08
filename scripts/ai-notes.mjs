@@ -64,6 +64,11 @@ const known = {
     description: '人是流水线的瓶颈，垃圾也会规模化：野心阶梯 2x 到 100x 对照 PACS 产品线，每多一个零都要靠验证和终止机制挣出来。',
     category: '学习笔记', date: '2026-12-08', order: 10,
   },
+  '/ai-notes/agent-idea-to-production/': {
+    title: '原型只要几天，上生产才是硬仗——Anthropic FDE 方法精读',
+    description: '五阶段十三步把 agent 送进生产：选题先过两个检查点，验收标准动手前定死，影子模式同卷打分，复核按证据递减；对照 PACS 三层标准、A2 签发门与 MVP 闭环。',
+    category: '学习笔记', date: '2026-12-09', order: 11,
+  },
 };
 
 function htmlFiles(dir) {
