@@ -65,8 +65,8 @@ const known = {
     category: '学习笔记', date: '2026-12-08', order: 10,
   },
   '/ai-notes/agent-idea-to-production/': {
-    title: '原型只要几天，上生产才是硬仗——Anthropic FDE 方法精读',
-    description: '五阶段十三步把 agent 送进生产：选题先过两个检查点，验收标准动手前定死，影子模式同卷打分，复核按证据递减；对照 PACS 三层标准、A2 签发门与 MVP 闭环。',
+    title: '环转起来，才叫上生产——Anthropic FDE 方法精读',
+    description: '卡住的不是技术，是责任；解法的心脏是评测迭代闭环，其余步骤给环供血。对照 PACS，现在的质控没有环，AI-native 要把环建进系统。',
     category: '学习笔记', date: '2026-12-09', order: 11,
   },
 };
