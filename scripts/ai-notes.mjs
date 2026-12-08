@@ -59,6 +59,11 @@ const known = {
     description: '通用 agent 已经够用，缺的是领域专业知识：Skill 是装手艺的文件夹，渐进披露、与 MCP 互补；落到 PACS，是把影像科流程 know-how 沉淀成 Skill，而不是再造 agent。',
     category: '学习笔记', date: '2026-12-05', order: 9,
   },
+  '/ai-notes/ambition-is-the-bottleneck/': {
+    title: '你的野心，才是 Agent 的瓶颈——Addy Osmani 长文精读',
+    description: '人是流水线的瓶颈，垃圾也会规模化：野心阶梯 2x 到 100x 对照 PACS 产品线，每多一个零都要靠验证和终止机制挣出来。',
+    category: '学习笔记', date: '2026-12-08', order: 10,
+  },
 };
 
 function htmlFiles(dir) {
