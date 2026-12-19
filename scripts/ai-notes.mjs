@@ -69,6 +69,11 @@ const known = {
     description: '卡住的不是技术，是责任；解法的心脏是评测迭代闭环，其余步骤给环供血。对照 PACS，现在的质控没有环，AI-native 要把环建进系统。',
     category: '学习笔记', date: '2026-12-09', order: 11,
   },
+  '/ai-notes/ai-10x-2027-elad-gil/': {
+    title: '能力指数涨，部署线性爬——Elad Gil 2027 预测精读',
+    description: '能力指数增长、部署线性爬行，理解鸿沟与部署鸿沟越拉越大。对照 PACS，能力已经到了，医院信息化还停在外挂式 AI，鸿沟就是升级换代的窗口。',
+    category: '学习笔记', date: '2026-12-19', order: 12,
+  },
 };
 
 function htmlFiles(dir) {
