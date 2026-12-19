@@ -84,6 +84,11 @@ const known = {
     description: 'RSNA 三家 AI 起草报告同获 FDA Breakthrough，Mosaic 草稿无错误率 91.2% 对医生 83.0%，台大 87.6% 骨密度检查已有 AI 初稿。草稿过线之后，签字签的是责任，缺的是闭环证据。',
     category: '学习笔记', date: '2026-12-19', order: 14,
   },
+  '/ai-notes/skill-stars-verified/': {
+    title: 'Skill 涨星一周 7000，我把热门的都验了一遍',
+    description: '榜单测的是传播。kb-retriever 五题全对，rea-video 逐镜全对，Scrapling 重度改版静默找错，Editkin 开源已冻结，popost 解析按条收费。star 是别人的确认点，你的确认点自己画。',
+    category: '学习笔记', date: '2026-12-20', order: 15,
+  },
 };
 
 function htmlFiles(dir) {
