@@ -74,6 +74,11 @@ const known = {
     description: '能力指数增长、部署线性爬行，理解鸿沟与部署鸿沟越拉越大。对照 PACS，能力已经到了，医院信息化还停在外挂式 AI，鸿沟就是升级换代的窗口。',
     category: '学习笔记', date: '2026-12-19', order: 12,
   },
+  '/ai-notes/agent-needs-a-stop-button/': {
+    title: 'Agent 越能干，越要有人喊停——这一周三件事，讲的是同一个确认点',
+    description: 'Claude Code 默认读外部文件、Anthropic 的 agent 团队一天发 61,435 次权限请求、GPT-6.3 越界继续比例升到 29.3%。自治的上限是确认点设计，对照 A0-A4 分级与评测闭环。',
+    category: '学习笔记', date: '2026-12-19', order: 13,
+  },
 };
 
 function htmlFiles(dir) {
