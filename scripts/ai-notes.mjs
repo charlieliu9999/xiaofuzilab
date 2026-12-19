@@ -79,6 +79,11 @@ const known = {
     description: 'Claude Code 默认读外部文件、Anthropic 的 agent 团队一天发 61,435 次权限请求、GPT-6.3 越界继续比例升到 29.3%。自治的上限是确认点设计，对照 A0-A4 分级与评测闭环。',
     category: '学习笔记', date: '2026-12-19', order: 13,
   },
+  '/ai-notes/ai-report-sign-again/': {
+    title: 'AI 写的报告比医生少出错，主任这下敢签字吗',
+    description: 'RSNA 三家 AI 起草报告同获 FDA Breakthrough，Mosaic 草稿无错误率 91.2% 对医生 83.0%，台大 87.6% 骨密度检查已有 AI 初稿。草稿过线之后，签字签的是责任，缺的是闭环证据。',
+    category: '学习笔记', date: '2026-12-19', order: 14,
+  },
 };
 
 function htmlFiles(dir) {
