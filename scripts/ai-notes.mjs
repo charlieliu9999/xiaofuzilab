@@ -89,6 +89,11 @@ const known = {
     description: '榜单测的是传播。kb-retriever 五题全对，rea-video 逐镜全对，Scrapling 重度改版静默找错，Editkin 开源已冻结，popost 解析按条收费。star 是别人的确认点，你的确认点自己画。',
     category: '学习笔记', date: '2026-12-20', order: 15,
   },
+  '/ai-notes/chinese-longform-wasteland/': {
+    title: '简中区每天只有 30 篇长文，垂直赛道还是无人区',
+    description: '过去 30 天活跃博主池只产出 925 篇长文，日均约 30 篇，周榜进前 100 只要 139 收藏。AI 观察进百率 2.2%，垂直赛道几乎没人写。我们写什么、不写什么，这篇说清。',
+    category: '学习笔记', date: '2026-12-20', order: 16,
+  },
 };
 
 function htmlFiles(dir) {
