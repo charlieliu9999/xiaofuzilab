@@ -99,6 +99,11 @@ const known = {
     description: 'X 长文算月入1万美元的账，4个客户乘2500。搬到医院，1.4万套PACS存量、年均2400家进升级窗口、整单80万，AI不能单独收费，只能卖科室效率。证据和卖结果两条两边都成立。',
     category: '学习笔记', date: '2026-12-20', order: 17,
   },
+  '/ai-notes/digital-human-skill-verified/': {
+    title: '闲鱼120元一单的数字人Skill，我验完进了自己的管线',
+    description: '闲鱼接单带火的数字人 Skill muse-digital-human，我们深核查收费段、单段验画面、多段验接缝、人耳验发音，47.7 秒口语版成片过关，正式进了自己的专家口播管线。',
+    category: '学习笔记', date: '2026-12-21', order: 18,
+  },
 };
 
 function htmlFiles(dir) {
