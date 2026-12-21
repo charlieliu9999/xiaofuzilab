@@ -19,6 +19,13 @@ const publishedPosts = (Object.values(rawPosts) as any[])
     <aside class="hero-note" aria-label="本站关注方向"><span class="note-index">01—03</span><p>AI 协作</p><p>系统思考</p><p>研究方法</p><small>持续观察，长期写作。</small></aside>
   </section>
   <ContentChannels />
+  <section aria-labelledby="learning-entry" class="animate-on-scroll">
+    <div class="topics-heading"><h2 id="learning-entry">学习 · Agent 基础与精读</h2><a href="/ai-agent/">打开学习伴侣 →</a></div>
+    <div class="content-channels" style="margin-top:0">
+      <a class="content-channel" href="/ai-agent/"><strong>AI Agent 学习伴侣 →</strong><p>配合《深入理解 AI Agent》的交互课程、章节测验与本机学习进度，适合先建立基础概念。</p></a>
+      <a class="content-channel" href="/posts/anthropic-20-agent-guide/"><strong>Anthropic 20 篇精读指南 →</strong><p>四周精读路线、逐篇要点拆解、落地 checklist 与自测题，适合在基础课之后做专题精读。</p></a>
+    </div>
+  </section>
   <section aria-labelledby="featured-topics"><div class="topics-heading"><h2 id="featured-topics">HTML 专题 · 完整方案</h2><a href="/ai-notes/">查看全部专题 →</a></div><AiNoteCards limit={3} /></section>
   <div class="section-rule"><span>Selected writing</span></div>
   <div class="flex items-center justify-between mb-8"><h2 class="text-xs font-semibold tracking-widest uppercase" style="color:var(--color-text-faint);letter-spacing:.12em">最新文章</h2><span class="text-xs" style="color:var(--color-text-faint)">{publishedPosts.length} 篇</span></div>

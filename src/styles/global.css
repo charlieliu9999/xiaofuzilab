@@ -137,15 +137,6 @@
   .hero-title { font-size: clamp(2.55rem, 12vw, 4rem); }
   .site-mark small { display: none; }
   .navbar .h-16 { height: 4.25rem; }
-  .nav-link { font-size: 0; padding-inline: .35rem !important; }
-  .nav-link::before { font-size: .72rem; }
-  .nav-link[href="/"]::before { content: "首页"; }
-  .nav-link[href="/posts"]::before { content: "文章"; }
-  .nav-link[href="/tags"]::before { content: "标签"; }
-  .nav-link[href="/collection"]::before { content: "收藏"; }
-  .nav-link[href="/ai-notes"]::before { content: "AI"; }
-  .nav-link[href="/publish"]::before { content: "发布"; }
-  .nav-link[href="/about"]::before { content: "关于"; }
 }
 
 /* Knowledge publishing channels */

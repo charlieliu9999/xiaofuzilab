@@ -26,7 +26,7 @@ git push -u origin main
 ## 步骤 3：绑定自定义域名（可选）
 
 1. Cloudflare Pages → 你的项目 → **自定义域**
-2. 添加你的域名（如 `charlieliu.blog`）
+2. 添加你的域名（当前站点地址为 `https://charlie-blog.pages.dev`）
 3. 按提示配置 DNS
 
 ## 写文章
