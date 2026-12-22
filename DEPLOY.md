@@ -7,7 +7,7 @@ cd blog
 git init
 git add .
 git commit -m "初始化博客"
-git remote add origin https://github.com/charlieliu9999/blog.git
+git remote add origin https://github.com/charlieliu9999/xiaofuzilab.git
 git push -u origin main
 ```
 
@@ -62,7 +62,7 @@ npm run preview  # 预览构建结果
 
 ## 与多平台分发配合
 
-博客构建后自动生成 RSS：`https://你的域名/rss.xml`
+博客构建后自动生成 RSS：`https://charlie-blog.pages.dev/rss.xml`
 
 将这个 RSS 地址配合 Wechatsync 浏览器插件使用，可以实现：
 - 博客首发 → 提取文章 → 一键同步到掘金/CSDN/知乎

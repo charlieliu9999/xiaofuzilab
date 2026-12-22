@@ -1,37 +1,67 @@
-<claude-mem-context>
-# Memory Context
-
-# [blog] recent context, 2026-07-11 11:44pm GMT+8
-
-Legend: 🎯session 🔴bugfix 🟣feature 🔄refactor ✅change 🔵discovery ⚖️decision
-Format: ID TIME TYPE TITLE
-Fetch details: get_observations([IDs]) | Search: mem-search skill
-
-Stats: 3 obs (1,205t read) | 16,717t work | 93% savings
-
-### Jul 11, 2026
-5588 11:01p 🔵 Cloudflare Pages Deployment Initiated for Blog Project at /Users/charlieliu/CodeBuddy/20260711005018/blog
-5589 " 🔵 Blog Project Environment Audit — Astro Framework, GitHub Remote, Wrangler Not Installed
-5590 11:02p 🔵 Cloudflare Auth Failure Root Cause — Non-Interactive Environment Blocks wrangler login
-
-Access 17k tokens of past work via get_observations([IDs]) or mem-search skill.
-</claude-mem-context>
-
 # Blog publishing instructions
 
 This is an Astro blog deployed automatically from GitHub `main` to Cloudflare Pages.
 
-## Publish an article
+All AI agents working in this repository (Grok Bot, Codex, Claude Code, WorkBuddy, CodeBuddy, Hermes, and others) must follow this publishing standard. A machine-readable Chinese copy is published at `public/blog-publish-skill.md` and, after deployment, at `https://charlie-blog.pages.dev/blog-publish-skill.md`.
 
-1. Create one Markdown file in `src/content/posts/`.
-2. Include `title`, `description`, `date`, `tags`, unique `slug`, and `draft` in Frontmatter.
-3. Use `draft: false` only when the content is ready for production.
-4. Run `npm run build` and confirm the new `/posts/<slug>/` route is generated.
-5. Stage only files belonging to the current task; preserve unrelated working-tree changes.
-6. Commit and push to `origin main`. Cloudflare Pages deploys automatically.
-7. Verify the new URL at `https://charlie-blog.pages.dev/posts/<slug>/` and confirm HTTP 200.
+## Source of truth
 
-Never claim publishing succeeded based only on `git push`; wait for and verify the Cloudflare deployment.
+- Canonical repository: `https://github.com/charlieliu9999/xiaofuzilab` (`main` branch, Astro + Cloudflare Pages).
+- The old repository `charlieliu9999/xiaofuzi-lab` is archived and GitHub Pages is disabled. Never publish to that repository again.
+- Live site: `https://charlie-blog.pages.dev`
+- RSS: `https://charlie-blog.pages.dev/rss.xml`
+- `charlieliu.blog` is unregistered. Do not use it in config, RSS, sitemap, canonical URLs, or links.
+
+## Three content types
+
+### 1. Markdown articles
+
+- Path: `src/content/posts/<slug>.md`
+- Live URL: `/posts/<slug>/`
+- Required frontmatter:
+  - `title`
+  - `description`
+  - `date` (`YYYY-MM-DD`)
+  - `tags` (1–5 items; do not use `/` in a tag)
+  - unique lowercase-hyphen `slug`
+  - `draft` (`false` only when the article is ready for production; otherwise `true`)
+- Do **not** repeat an H1 `# Title` at the top of the Markdown body. The template already renders `title` as the page heading.
+
+### 2. HTML editorial / observation notes
+
+- Path: `public/ai-notes/`
+- Live URL: `/ai-notes/<file>`
+- Prefer `public/ai-notes/<slug>/index.html` with a page `<title>` and description. Do not list the same piece again as a Markdown article.
+
+### 3. Interactive learning app
+
+- Path: `public/ai-agent/`
+- Live URL: `/ai-agent/`
+- Static asset prefixes must use `/ai-agent/`. Never use `/xiaofuzi-lab/`.
+
+## Publish workflow
+
+1. Confirm you are in `charlieliu9999/xiaofuzilab` and working from current `main`.
+2. Create or update only the files that belong to the current task. Preserve unrelated working-tree changes.
+3. For Markdown articles, fill the required frontmatter and keep `draft: false` only when the content is ready.
+4. Run `npm run build` and confirm:
+   - the build finishes with zero errors
+   - the target route exists in `dist/`
+   - `dist/rss.xml` and the sitemap contain no `charlieliu.blog`
+5. Commit and push. If the current environment requires a pull request, open it against `main` and wait until the change is on `main`. Cloudflare Pages deploys automatically from `main`.
+6. In GitHub checks, verify `build` (GitHub Actions) and `Cloudflare Pages`. `Workers Builds: xiaofuzilab` is a legacy unused check; its failure does not affect Pages deployment.
+7. Perform live verification as specified below. Never claim publishing succeeded based only on `git push` or HTTP 200.
+
+## Live verification (mandatory)
+
+Missing paths on `charlie-blog.pages.dev` also return HTTP 200 with the homepage `<title>Charlie Liu</title>`. HTTP 200 alone is not proof that the target page is live.
+
+Always verify all of the following, then report the verified live URL to the user:
+
+1. The target URL returns HTTP 200 **and** `<title>` contains the actual article or page title.
+2. Key body content is present, and the page has no `charlieliu.blog` links.
+3. For Markdown articles, the entry appears in `https://charlie-blog.pages.dev/rss.xml` with `https://charlie-blog.pages.dev` URLs.
+4. Report the verified live URL to the user.
 
 ## Optional final-pass prose review
 
