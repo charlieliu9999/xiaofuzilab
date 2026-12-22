@@ -4,9 +4,12 @@ import { prepareAiNotes, getAiNotes, aiNotesIntegration } from './scripts/ai-not
 
 prepareAiNotes();
 export default defineConfig({
-  site: 'https://charlieliu.blog',
+  site: 'https://charlie-blog.pages.dev',
   integrations: [
-    sitemap({ customPages: getAiNotes().map(note => new URL(note.href, 'https://charlieliu.blog').href) }),
+    sitemap({ customPages: [
+      ...getAiNotes().map(note => new URL(note.href, 'https://charlie-blog.pages.dev').href),
+      'https://charlie-blog.pages.dev/ai-agent/',
+    ] }),
     aiNotesIntegration(),
   ],
   markdown: { shikiConfig: { theme: 'github-dark' } },

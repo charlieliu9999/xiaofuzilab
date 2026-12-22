@@ -5,12 +5,13 @@ export const SITE = {
   author: "Charlie Liu",
   tagline: "Notes on AI, systems & ways of thinking",
   lang: "zh-CN",
-  siteUrl: "https://charlieliu.blog",
+  siteUrl: "https://charlie-blog.pages.dev",
 };
 export const NAV = [
   { label: "首页", href: "/" },
   { label: "文章", href: "/posts/" },
   { label: "HTML 专题", href: "/ai-notes/" },
+  { label: "学习", href: "/ai-agent/" },
   { label: "收藏", href: "/collection/" },
   { label: "发布", href: "/publish" },
   { label: "关于", href: "/about" },

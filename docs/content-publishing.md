@@ -4,6 +4,7 @@
 
 - `/posts/`：`src/content/posts/*.md` 博客文章。frontmatter含title、description、date、tags、slug和draft。标签中不要使用`/`，当前标签页采用单段路由。
 - `/ai-notes/`：完整HTML专题。新文件放在 `public/ai-notes/<slug>/index.html`，附带title及description；构建时自动进入专题目录并添加返回导航。普通`.html`文件同样可索引。不要把博客文章重复列作HTML专题。
+- `/ai-agent/`：独立静态学习应用，文件位于 `public/ai-agent/`。资源与路由前缀必须是 `/ai-agent/`，不要再使用旧站的 `/xiaofuzi-lab/` 前缀。
 - `/collection/`：`src/data/collection.mjs` 中用户提供的原文URL。链接直接打开原站，记录核查日期及可读状态；未能核验的历史链接单独分组。保留suppliedUrl，浏览地址可把Git克隆URL改为仓库阅读URL。不从生成文档的参考文献自动批量充当用户收藏。
 
 ## 完整HTML与返回
